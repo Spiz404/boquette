@@ -41,6 +41,7 @@
         const canvas = document.getElementById('bouquet');
         Bouquet.create(canvas, Bouquet.DEFAULT_CONFIG, {
           fontPx: (width, height) => Math.max(7, Math.min(13, Math.min(width / 56, height / 42))),
+          zoom: window.matchMedia('(max-width: 600px)').matches ? 2 : 1,
           startBloomed: true,
         });
       });
